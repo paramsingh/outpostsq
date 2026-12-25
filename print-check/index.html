@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Print Check · Outpost Square</title>
-<meta name="description" content="A prelaunch pilot concept for checking print-ready PDFs before production.">
+<meta name="description" content="Catch common artwork problems before orders reach your print team. Join the Print Check early-access pilot.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <style>
 :root{--ink:#1c211f;--muted:#5a625e;--line:#e3ded3;--bg:#faf8f3;--card:#fff;--green:#2b4a3e;--accent:#c4612a}
@@ -60,34 +60,36 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 <main>
 <div class="intro">
 <p class="crumb"><a href="../">Home</a> / Print Check</p>
-<p class="kicker">Prelaunch pilot concept</p>
-<h1>One last check before a PDF goes to print.</h1>
-<p class="lead">A small, focused preflight checker for print shops, designers and independent publishers.</p>
+<p class="kicker">Early access</p>
+<h1>Stop chasing customers for corrected artwork.</h1>
+<p class="lead">Give customers a way to check their PDF against your print requirements before they submit it. Catch common mistakes early, avoid extra emails and keep orders moving.</p>
 </div>
 
-<h2>From a test file</h2>
-<p class="sample-label">Synthetic example from a local prototype. Intended job: 5 × 7 in trim, 0.125 in bleed, embedded fonts and 300 ppi raster artwork.</p>
+<h2>How it will work</h2>
 <div class="card">
-<p class="sample-result">Original test PDF: 4 of 4 checks flagged.</p>
 <ul class="checks">
-<li><strong>Trim size</strong><span class="finding">4.9 × 7 in instead of 5 × 7 in.</span></li>
-<li><strong>Bleed metadata</strong><span class="finding">0 in instead of the required 0.125 in.</span></li>
-<li><strong>Font resources</strong><span class="finding">Unembedded Helvetica detected.</span></li>
-<li><strong>Effective image resolution</strong><span class="finding">50 ppi at placed size instead of 300 ppi.</span></li>
+<li><strong>Set your print requirements.</strong><span class="finding">Choose the size, bleed, font and image resolution your shop needs.</span></li>
+<li><strong>Give customers your check link.</strong><span class="finding">They get clear instructions on what to fix before they submit their files.</span></li>
+<li><strong>Receive artwork with fewer surprises.</strong><span class="finding">Your team can focus on production and final approval rather than explaining the same file issues again and again.</span></li>
 </ul>
-<p class="meta">Corrected test PDF: passed all four checks, with the specified trim, bleed metadata, embedded font resources and 300 ppi effective raster placement.</p>
 </div>
-<h2>What it would do</h2>
-<p>A preflight report you can use before sending a job into your existing production workflow. The intent is to catch avoidable mistakes and make each finding easy to investigate, not replace your print-production judgment.</p>
-<h2>Current limits</h2>
-<p>There is a local working prototype, not a live uploaded-file service. These checks do not certify PDF/X compliance, verify visual bleed coverage or ink colors, or prove that every font used by the artwork is embedded. We are exploring those requirements with print professionals before committing to a hosted pilot.</p>
-
-<h2>Proposed pilot</h2>
+<h2>What your customer will see</h2>
+<p class="sample-label">Example report for a 5 × 7 in postcard.</p>
 <div class="card">
-<p class="price">$49<span class="meta"> / month</span></p>
-<p>We are testing whether a recurring, focused PDF preflight tool is useful enough to pay for. Tell us the kind of files you receive, which tool you use now and what errors still cost you time. Please do not send customer files in the initial email.</p>
-<p class="note">Pricing is a hypothesis for a future product, not an active subscription or commitment. No payment is required for a conversation.</p>
-<a class="cta" href="mailto:param@outpostsq.com?subject=Interested%20in%20a%20pilot%3A%20Print%20Check">Interested in a pilot</a>
+<p class="sample-result">4 issues to fix before submitting</p>
+<ul class="checks">
+<li><strong>Wrong size</strong><span class="finding">Your PDF is 4.9 × 7 in. Change it to 5 × 7 in.</span></li>
+<li><strong>Missing bleed</strong><span class="finding">Add the required 0.125 in bleed when exporting your PDF.</span></li>
+<li><strong>Unembedded font</strong><span class="finding">Embed Helvetica in your exported PDF.</span></li>
+<li><strong>Low-resolution image</strong><span class="finding">Replace the 50 ppi image with one that is at least 300 ppi at print size.</span></li>
+</ul>
+</div>
+<h2>Join the pilot</h2>
+<div class="card">
+<p class="price">$49<span class="meta"> / month per shop</span></p>
+<p>Your own print requirements, a customer-facing check link and useful artwork feedback, without changing your existing ordering system.</p>
+<a class="cta" href="mailto:param@outpostsq.com?subject=Interested%20in%20a%20pilot%3A%20Print%20Check">I'm interested in Print Check</a>
+<p class="note">We're building Print Check and welcoming early pilot partners. No payment or commitment today.</p>
 </div>
 </main>
 <footer><a href="../">Outpost Square</a></footer>

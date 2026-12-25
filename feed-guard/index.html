@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Feed Guard · Outpost Square</title>
-<meta name="description" content="A prelaunch pilot concept for comparing supplier CSV snapshots before an import.">
+<meta name="description" content="Catch unexpected changes in supplier product, price and stock data before import. Join the Feed Guard early-access pilot.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <style>
 :root{--ink:#1c211f;--muted:#5a625e;--line:#e3ded3;--bg:#faf8f3;--card:#fff;--green:#2b4a3e;--accent:#c4612a}
@@ -60,33 +60,36 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 <main>
 <div class="intro">
 <p class="crumb"><a href="../">Home</a> / Feed Guard</p>
-<p class="kicker">Prelaunch pilot concept</p>
-<h1>Catch bad supplier feeds before they reach your store.</h1>
-<p class="lead">An independent, read-only sanity check for teams managing supplier catalogs.</p>
+<p class="kicker">Early access</p>
+<h1>Don't let one bad supplier file wreck your catalog.</h1>
+<p class="lead">Feed Guard is designed to flag unexpected price changes, disappearing products and broken stock columns before your supplier feed reaches your store. Keep your existing importer and catch problems earlier.</p>
 </div>
 
-<h2>From a test feed</h2>
-<p class="sample-label">Synthetic before/after CSV snapshots from a working local prototype. Full-feed mode, with a 20% SKU-loss threshold and a 40% absolute price-change threshold.</p>
+<h2>How it will work</h2>
 <div class="card">
-<p class="sample-result">4,000 → 3,158 unique SKUs. Review before import.</p>
 <ul class="checks">
-<li><strong>842 baseline SKUs missing (21.05%)</strong><span class="finding">Incoming snapshot had 3,161 rows and 3,158 unique valid SKU IDs.</span></li>
-<li><strong>Missing expected column</strong><span class="finding"><code>stock_qty</code> disappeared; <code>inventory</code> appeared. Possible rename, not an assumed mapping.</span></li>
-<li><strong>3 duplicate identifiers</strong><span class="finding">Ambiguous IDs are excluded from price comparisons.</span></li>
-<li><strong>30 large price changes</strong><span class="finding">Example: F-204 went from $49.00 to $4.90 (−90%).</span></li>
+<li><strong>Connect your supplier feeds.</strong><span class="finding">Set the expected fields and thresholds for each supplier.</span></li>
+<li><strong>Check each new delivery.</strong><span class="finding">Compare against the last known-good catalog and flag suspicious changes.</span></li>
+<li><strong>Know what needs attention.</strong><span class="finding">Review a concise report before an import. Your existing tools still control the store.</span></li>
 </ul>
 </div>
-<h2>What it would do</h2>
-<p>Compare a known-good file with the next delivery and surface changes worth checking before an existing importer runs. A full snapshot can expose missing products; in delta or incremental mode, absent SKU rows are expected, so the loss check is skipped.</p>
-<h2>Current limits</h2>
-<p>The local prototype compares UTF-8 CSV files in the browser without uploading them or connecting to your store. It checks stock-column presence, not stock values, and assumes a stable SKU field and the same price currency. It does not block imports. XML support, scheduling, automatic feed retrieval and alerts are future possibilities, not available features.</p>
-
-<h2>Proposed pilot</h2>
+<h2>What a warning could look like</h2>
+<p class="sample-label">Example: a supplier delivers a new CSV with several unexpected changes.</p>
+<div class="card">
+<p class="sample-result">842 products missing. Review this feed before importing.</p>
+<ul class="checks">
+<li><strong>21% of products disappeared</strong><span class="finding">The catalog dropped from 4,000 to 3,158 unique SKUs.</span></li>
+<li><strong>Stock column changed</strong><span class="finding">The expected stock_qty field is missing.</span></li>
+<li><strong>3 duplicate SKUs</strong><span class="finding">Several product IDs appear more than once.</span></li>
+<li><strong>30 unusual price changes</strong><span class="finding">One product, F-204, dropped from $49.00 to $4.90.</span></li>
+</ul>
+</div>
+<h2>Join the pilot</h2>
 <div class="card">
 <p class="price">$49<span class="meta"> / month</span></p>
-<p>The proposed monitoring pilot covers up to three feeds. Tell us which importer you use and the last supplier-feed error that mattered. No production credentials or confidential files needed for a conversation.</p>
-<p class="note">Pricing is a hypothesis for a future product, not an active subscription or commitment. No payment is required for a conversation.</p>
-<a class="cta" href="mailto:param@outpostsq.com?subject=Interested%20in%20a%20pilot%3A%20Feed%20Guard">Interested in a pilot</a>
+<p>Monitor up to three supplier feeds. Get a clear report of what changed, which products are affected and what to investigate before your next import.</p>
+<a class="cta" href="mailto:param@outpostsq.com?subject=Interested%20in%20a%20pilot%3A%20Feed%20Guard">I'm interested in Feed Guard</a>
+<p class="note">We're building Feed Guard and welcoming early pilot partners. No payment or commitment today.</p>
 </div>
 </main>
 <footer><a href="../">Outpost Square</a></footer>
