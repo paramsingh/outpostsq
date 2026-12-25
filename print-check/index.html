@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Print Check · Outpost Square</title>
+<meta name="description" content="A prelaunch pilot concept for checking print-ready PDFs before production.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+:root{--ink:#1c211f;--muted:#5a625e;--line:#e3ded3;--bg:#faf8f3;--card:#fff;--green:#2b4a3e;--accent:#c4612a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:680px;margin:0 auto;padding:0 22px}
+header{padding:32px 0 0;display:flex;align-items:center;gap:10px}
+header svg{width:30px;height:30px;flex:none}
+.brand{font-weight:650;font-size:19px;letter-spacing:.01em}
+h1{font-size:clamp(30px,6vw,42px);line-height:1.15;letter-spacing:-.01em;margin:64px 0 16px}
+.lead{font-size:20px;color:var(--muted);margin:0 0 8px}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.09em;color:var(--green);margin:56px 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 24px;margin:0 0 14px}
+.card h3{margin:0 0 6px;font-size:20px}
+.card p{margin:0 0 10px}
+.card p:last-child{margin-bottom:0}
+.meta{color:var(--muted);font-size:15px}
+a{color:var(--green);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+ul{padding-left:20px;margin:0}
+li{margin-bottom:8px}
+.contact{font-size:20px}
+footer{border-top:1px solid var(--line);margin:72px 0 0;padding:20px 0 40px;color:var(--muted);font-size:14px}
+@media (max-width:480px){body{font-size:16px}.lead,.contact{font-size:18px}h1{margin-top:44px}.card{padding:18px}}
+
+.brand-link{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
+.brand-link:hover{color:var(--green)}
+.intro h1{margin:16px 0 16px}
+.crumb{margin:32px 0 0;color:var(--muted);font-size:14px}
+.kicker{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--green);font-weight:700;margin:32px 0 0}
+.sample-label{color:var(--muted);font-size:14px;margin:0 0 14px}
+.sample-result{background:#f3efe6;border:1px solid var(--line);border-left:4px solid var(--accent);padding:14px 16px;border-radius:6px;margin:0 0 16px;font-weight:650}
+.checks{margin:0;padding:0;list-style:none}
+.checks li{padding:14px 0;margin:0;border-bottom:1px solid var(--line)}
+.checks li:first-child{padding-top:0}.checks li:last-child{border-bottom:0;padding-bottom:0}
+.checks strong{font-size:16px;display:block;margin:0 0 3px}
+.checks .finding{color:var(--muted);display:block;font-size:15px}
+.price{font-size:28px;font-weight:650;line-height:1.25;margin:0}
+.cta{display:inline-block;background:var(--green);color:white;padding:10px 18px;text-decoration:none;font-weight:650;border-radius:7px;margin-top:10px}
+.cta:hover{background:#203c31;color:white}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.note{font-size:15px;color:var(--muted)}
+@media(max-width:480px){.crumb{margin-top:26px}.kicker{margin-top:24px}.cta{display:block;text-align:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand-link" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#f3efe6"/><rect x="4" y="4" width="12" height="12" fill="#2b4a3e"/><rect x="16" y="16" width="12" height="12" fill="#2b4a3e"/><circle cx="22" cy="10" r="3.4" fill="#c4612a"/></svg>
+<span class="brand">Outpost Square</span></a>
+</header>
+<main>
+<div class="intro">
+<p class="crumb"><a href="../">Home</a> / Print Check</p>
+<p class="kicker">Prelaunch pilot concept</p>
+<h1>One last check before a PDF goes to print.</h1>
+<p class="lead">A small, focused preflight checker for print shops, designers and independent publishers.</p>
+</div>
+
+<h2>From a test file</h2>
+<p class="sample-label">Synthetic example from a local prototype. Intended job: 5 × 7 in trim, 0.125 in bleed, embedded fonts and 300 ppi raster artwork.</p>
+<div class="card">
+<p class="sample-result">Original test PDF: 4 of 4 checks flagged.</p>
+<ul class="checks">
+<li><strong>Trim size</strong><span class="finding">4.9 × 7 in instead of 5 × 7 in.</span></li>
+<li><strong>Bleed metadata</strong><span class="finding">0 in instead of the required 0.125 in.</span></li>
+<li><strong>Font resources</strong><span class="finding">Unembedded Helvetica detected.</span></li>
+<li><strong>Effective image resolution</strong><span class="finding">50 ppi at placed size instead of 300 ppi.</span></li>
+</ul>
+<p class="meta">Corrected test PDF: passed all four checks, with the specified trim, bleed metadata, embedded font resources and 300 ppi effective raster placement.</p>
+</div>
+<h2>What it would do</h2>
+<p>A preflight report you can use before sending a job into your existing production workflow. The intent is to catch avoidable mistakes and make each finding easy to investigate, not replace your print-production judgment.</p>
+<h2>Current limits</h2>
+<p>There is a local working prototype, not a live uploaded-file service. These checks do not certify PDF/X compliance, verify visual bleed coverage or ink colors, or prove that every font used by the artwork is embedded. We are exploring those requirements with print professionals before committing to a hosted pilot.</p>
+
+<h2>Proposed pilot</h2>
+<div class="card">
+<p class="price">$49<span class="meta"> / month</span></p>
+<p>We are testing whether a recurring, focused PDF preflight tool is useful enough to pay for. Tell us the kind of files you receive, which tool you use now and what errors still cost you time. Please do not send customer files in the initial email.</p>
+<p class="note">Pricing is a hypothesis for a future product, not an active subscription or commitment. No payment is required for a conversation.</p>
+<a class="cta" href="mailto:param@outpostsq.com?subject=Interested%20in%20a%20pilot%3A%20Print%20Check">Interested in a pilot</a>
+</div>
+</main>
+<footer><a href="../">Outpost Square</a></footer>
+</div>
+</body>
+</html>
